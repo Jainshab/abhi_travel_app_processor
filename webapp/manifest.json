@@ -152,7 +152,7 @@
               "type": "ResponsiveTable"
             },
             "dataLoadSettings": {
-              "loadDataOnAppLaunch": "always"
+              "loadDataOnAppLaunch": "never"
             }
           }
         },
